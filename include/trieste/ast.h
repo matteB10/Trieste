@@ -134,7 +134,7 @@ namespace trieste
 
     // `owner` is the node that holds this symbol table. Entries that are no
     // longer under `owner` (e.g. removed by a rewrite earlier in the current
-    // pass, before the table is rebuilt) are marked as detached. 
+    // pass, before the table is rebuilt) are marked as detached.
     void str(std::ostream& out, size_t level, NodeDef* owner = nullptr);
   };
 
